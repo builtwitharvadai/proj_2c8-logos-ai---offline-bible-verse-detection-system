@@ -1,0 +1,2 @@
+# proj_2c8-logos-ai---offline-bible-verse-detection-system
+Logos AI is an AI-powered Bible verse detection and projection system that listens to live spoken word and automatically detects, paraphrases, and projects relevant Bible verses in real-time. The system operates offline using Windows native speech recognition (Win+H) and combines desktop technology with AI to bridge the gap between spoken word and
